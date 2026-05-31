@@ -1,0 +1,53 @@
+name: gpt_voice_assistant_app
+description: A voice assistant powered by GPT, Firebase and Flutter.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.3 <4.0.0"
+
+dependencies:
+  animate_do: ^3.1.2
+  flutter_markdown: ^0.7.4
+  cloud_firestore: ^6.4.1
+  cupertino_icons: ^1.0.2
+  firebase_auth: ^6.5.1
+  firebase_core: ^4.9.0
+  firebase_storage: ^13.4.1
+  flutter:
+    sdk: flutter
+  flutter_dotenv: ^5.1.0
+  flutter_localizations:
+    sdk: flutter
+  flutter_tts: ^3.8.3
+  google_sign_in: ^6.2.1
+  http: ^1.1.0
+  intl: ^0.20.2
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  record: ^5.2.0
+  url_launcher: ^6.1.14
+  window_manager: ^0.4.3
+  audioplayers: ^6.1.0
+
+dev_dependencies:
+  flutter_lints: ^2.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - .env
+
+  fonts:
+    - family: Cera Pro
+      fonts:
+        - asset: assets/fonts/Cera-Pro-Bold.otf
+        - asset: assets/fonts/Cera-Pro-Medium.otf
+
+dependency_overrides:
+  web: ^0.5.1
+  record_linux: ^1.3.0

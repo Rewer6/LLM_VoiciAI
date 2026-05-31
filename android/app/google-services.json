@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "358580225029",
+    "project_id": "voicegpt-6fb91",
+    "storage_bucket": "voicegpt-6fb91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358580225029:android:3c0273ae5e360b3153086c",
+        "android_client_info": {
+          "package_name": "com.example.gpt_voice_assistant_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVvc7SyPMBiCYZ2I6FZIkmZ6aE9AAXCig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
